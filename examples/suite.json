@@ -1,0 +1,31 @@
+{
+  "name": "affiliate-page-qa",
+  "rubric": {
+    "name": "content-qa",
+    "criteria": ["accuracy", "sources", "tone"],
+    "weights": [3, 2, 1]
+  },
+  "cases": [
+    {
+      "id": "title-mentions-site",
+      "output": "AI Tools For Gigs - honest tool reviews and comparisons",
+      "contains": ["AI Tools For Gigs"],
+      "banned": ["guaranteed", "get rich"],
+      "min_words": 5,
+      "max_words": 20,
+      "rubric_scores": [9, 8, 9]
+    },
+    {
+      "id": "affiliate-disclosure",
+      "output": "Disclosure: this page contains affiliate links. We may earn a commission at no extra cost to you.",
+      "contains": ["affiliate"],
+      "banned": ["guaranteed"],
+      "rubric_scores": [10, 9, 9]
+    },
+    {
+      "id": "banned-phrase-check",
+      "output": "This tool is guaranteed to 10x your income in a week.",
+      "banned": ["guaranteed", "10x your income"]
+    }
+  ]
+}
